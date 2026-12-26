@@ -1,12 +1,14 @@
 ![Ritmo · Riprenditi il tuo tempo](docs/images/banner.png)
 
 <p align="center">
-  <strong>Ritmo 1.0.0</strong> · Android 6.0 e successivi · Offline · Italiano, inglese, spagnolo e francese
+  <a href="https://github.com/Hexboi/Ritmo/releases/latest/download/Ritmo.apk"><img src="docs/images/scarica-apk.svg" width="336" alt="Scarica l’APK di Ritmo per Android, ultima versione stabile"></a>
   <br>
-  <a href="#licenza-e-attribuzione">PolyForm Noncommercial 1.0.0</a> · Uso personale gratuito
+  <strong>Android 6.0 e successivi</strong> · Uso personale gratuito · Nessun account richiesto
+  <br>
+  <a href="https://github.com/Hexboi/Ritmo/releases/latest">Note di rilascio</a> · <a href="https://github.com/Hexboi/Ritmo/releases/latest/download/SHA256SUMS.txt">Impronte SHA-256</a> · <a href="#licenza-e-attribuzione">Licenza</a>
 </p>
 
-**Ritmo ti aiuta a decidere quando e per quanto tempo usare le app.** Puoi dedicare un’ora al giorno a tutti i social insieme, interrompere una sessione dopo venti minuti o lasciare disponibili solo le app che ti servono per studiare. Regole e statistiche restano sul telefono.
+**Ritmo ti aiuta a decidere quando e per quanto tempo usare le app.** Puoi dedicare un’ora al giorno a tutti i social insieme, interrompere una sessione dopo venti minuti o lasciare disponibili solo le app che ti servono per studiare. Regole e statistiche restano sul telefono. L’app funziona offline in italiano, inglese, spagnolo e francese.
 
 <p align="center">
   <a href="docs/ritmo-demo.mp4"><img src="docs/ritmo-anteprima.gif" width="600" alt="Dalle statistiche settimanali al gruppo Svago, al timer Focus e alla schermata di pausa"></a>
@@ -56,7 +58,7 @@ Ritmo rileva il cambio di app e mostra un avviso sopra l’app in pausa. Puoi to
 
 ## Installazione
 
-1. Nella sezione **Releases** del repository scarica `Ritmo-1.0.0.apk` e `SHA256SUMS.txt`. Verifica la provenienza del pacchetto e confronta la sua impronta SHA-256 con quella riportata nel file.
+1. [Scarica l’ultima versione stabile di Ritmo](https://github.com/Hexboi/Ritmo/releases/latest/download/Ritmo.apk) e confronta l’impronta dell’APK con quella in [SHA256SUMS.txt](https://github.com/Hexboi/Ritmo/releases/latest/download/SHA256SUMS.txt).
 2. Apri l’APK sul telefono e segui le indicazioni di Android.
 3. Apri Ritmo, tocca lo scudo **Controlli** e scegli **Accessibilità**. Leggi l’informativa e, se accetti, abilita **Ritmo · Limiti di utilizzo** nelle impostazioni di Android.
 4. Riapri **Controlli** e verifica che accanto ad **Accessibilità** compaia **Attivo**. Finché non imposti una regola o avvii Focus, è normale leggere **Nessun limite attivo** nella Home.
@@ -65,17 +67,17 @@ Ritmo rileva il cambio di app e mostra un avviso sopra l’app in pausa. Puoi to
 <details>
 <summary>Come verificare il download</summary>
 
-Nella cartella del file scaricato esegui il comando per il tuo sistema e confronta tutte le 64 cifre esadecimali della riga relativa all’APK.
+Nella cartella del file scaricato esegui il comando per il tuo sistema e confronta tutte le 64 cifre esadecimali con la riga dell’APK in `SHA256SUMS.txt`. Se il nome nella riga include il numero di versione, l’impronta deve comunque coincidere con quella di `Ritmo.apk`.
 
 | Sistema | Comando |
 | --- | --- |
-| Windows PowerShell | `Get-FileHash .\Ritmo-1.0.0.apk -Algorithm SHA256` |
-| macOS | `shasum -a 256 Ritmo-1.0.0.apk` |
-| Linux | `sha256sum Ritmo-1.0.0.apk` |
+| Windows PowerShell | `Get-FileHash .\Ritmo.apk -Algorithm SHA256` |
+| macOS | `shasum -a 256 Ritmo.apk` |
+| Linux | `sha256sum Ritmo.apk` |
 
 Se i valori differiscono, interrompi l’installazione.
 
-Se hai gli strumenti di sviluppo Android, puoi controllare anche la firma con `apksigner verify --print-certs Ritmo-1.0.0.apk`. L’impronta SHA-256 del certificato pubblico di Ritmo è `fd49edbd92c6112fe000b6184cfc6738fb2a5e5d52db57a5de13c09b03ff686f`.
+Se hai gli strumenti di sviluppo Android, puoi controllare anche la firma con `apksigner verify --print-certs Ritmo.apk`. L’impronta SHA-256 del certificato pubblico di Ritmo è `fd49edbd92c6112fe000b6184cfc6738fb2a5e5d52db57a5de13c09b03ff686f`.
 
 Se Android segnala una firma incompatibile, verifica l’origine della copia già installata. Disinstallare Ritmo cancella i dati locali.
 
@@ -142,3 +144,7 @@ Gradle copia i cinque documenti di licenza e attribuzione dalla radice del proge
 - La compilazione di rilascio produce `app/build/outputs/apk/release/app-release-unsigned.apk`. Per distribuirlo occorre firmarlo con una chiave privata custodita fuori dal repository.
 
 Entrambe le varianti usano l’identificativo `it.timeapp`. Per provare una build con firma diversa senza perdere i dati dell’installazione principale, usa un emulatore o un dispositivo di prova.
+
+### Pubblicare un aggiornamento
+
+Allega alla bozza della release l’APK firmato con il nome esatto `Ritmo.apk` e il file `SHA256SUMS.txt` aggiornato. Quando la contrassegni come ultima release stabile (*Latest*), il pulsante di download punta al nuovo APK senza modifiche al README.
