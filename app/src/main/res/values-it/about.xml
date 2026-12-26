@@ -1,0 +1,9 @@
+<resources>
+    <string name="about_title">Informazioni e licenze</string>
+    <string name="about_version">Versione %1$s</string>
+    <string name="about_summary">Puoi usare e modificare Ritmo per scopi non commerciali.\n\nSe distribuisci una copia, anche parziale, includi la licenza o il suo URL e tutti gli avvisi di Ritmo che iniziano con «Required Notice:».</string>
+    <string name="about_originals">Testi originali in inglese</string>
+    <string name="about_notice">Avvisi di Ritmo</string>
+    <string name="about_third_party">Avvisi di terze parti</string>
+    <string name="about_unavailable">Impossibile aprire questo documento.</string>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/brand</item>
+        <item name="android:windowBackground">@color/page</item>
+        <item name="android:statusBarColor">@color/page</item>
+        <item name="android:navigationBarColor">@color/page</item>
+    </style>
+    <color name="brand">#80E3BE</color>
+    <color name="page">#080A0C</color>
+    <color name="panel">#191C20</color>
+    <color name="ink">#F1F4F7</color>
+    <color name="muted">#BEC5CB</color>
+    <color name="tint">#153D32</color>
+    <color name="warning">#FFC8A3</color>
+    <color name="peach">#422A20</color>
+    <color name="on_brand">#101518</color>
+</resources>

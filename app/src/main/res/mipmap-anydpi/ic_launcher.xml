@@ -1,0 +1,8 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient android:angle="315" android:startColor="@color/icon_top" android:endColor="@color/icon_bottom"/>
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_clock"/>
+</layer-list>

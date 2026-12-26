@@ -1,0 +1,7 @@
+<resources>
+    <string name="stats_source_android">Android</string>
+    <string name="stats_source_both">Ritmo et Android</string>
+    <string name="stats_source_missing">Données indisponibles</string>
+    <string name="stats_source_time">Les rayures indiquent le temps importé d’Android. L’historique peut être incomplet. La moyenne exclut les jours sans données.</string>
+    <string name="stats_source_opens">Les ouvertures ne sont pas importées. Le total et la moyenne utilisent uniquement les données de Ritmo.</string>
+</resources>

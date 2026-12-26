@@ -1,0 +1,6 @@
+<resources>
+    <string name="focus_silent">Non disturbare durante Focus</string>
+    <string name="focus_silent_hint">Con il tuo permesso, Ritmo chiede ad Android di silenziare suonerie e notifiche. Sveglie, contenuti multimediali ed eccezioni di sistema possono restare udibili.</string>
+    <string name="focus_silent_grant">Consenti accesso a Non disturbare</string>
+    <string name="focus_silent_error">Controlla la modalità Ritmo e l’accesso a Non disturbare nelle impostazioni di Android.</string>
+</resources>

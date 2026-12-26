@@ -1,0 +1,27 @@
+<resources>
+    <string name="rule_groups">Les limites de groupe s’appliquent aussi (%1$s).</string>
+    <string name="rule_limits">Limites d’utilisation</string>
+    <string name="rule_optional">Laissez vides les champs dont vous n’avez pas besoin.</string>
+    <string name="rule_opens">Ouvertures par jour</string>
+    <string name="rule_session">Minutes par session</string>
+    <string name="rule_pause">Pause en fin de session (minutes)</string>
+    <string name="rule_grace">Durée de tolérance au retour (secondes)</string>
+    <string name="rule_grace_help">Si vous revenez avant la fin de ce délai, vous reprenez la même session. Le nombre d’ouvertures ne change pas.</string>
+    <string name="rule_example">Ex. %1$d</string>
+    <string name="rule_none">Aucune</string>
+    <string name="rule_range">Saisissez un nombre entre 0 et %1$d.</string>
+    <string name="rule_session_required">Pour ajouter une pause, définissez d’abord la durée de la session.</string>
+    <string name="rule_limit_required">Définissez au moins une limite.</string>
+    <string name="rule_try">Puis-je ouvrir l’appli maintenant ?</string>
+    <string name="rule_unlimited">Vous pouvez ouvrir l’appli. Aucune limite n’est active.</string>
+    <string name="rule_midnight">Vous pouvez ouvrir l’appli. Les compteurs journaliers sont remis à zéro à minuit.</string>
+    <string name="rule_until">Vous pouvez ouvrir l’appli. Si vous l’utilisez sans interruption, vous atteindrez la limite à %1$s.</string>
+    <string name="rule_preview">Simulation · %1$s</string>
+    <string name="rule_save">Enregistrer</string>
+    <string name="rule_week_title">Aucun créneau libre</string>
+    <string name="rule_week_message">Ces horaires bloquent %1$s toute la semaine.</string>
+    <string name="rule_edit">Modifier les horaires</string>
+    <string name="rule_save_anyway">Enregistrer quand même</string>
+    <string name="rule_remove">Supprimer</string>
+    <string name="rule_remove_confirm">Supprimer les limites individuelles de %1$s ?</string>
+</resources>

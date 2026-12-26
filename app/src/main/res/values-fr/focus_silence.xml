@@ -1,0 +1,6 @@
+<resources>
+    <string name="focus_silent">Ne pas déranger pendant Focus</string>
+    <string name="focus_silent_hint">Avec votre accord, Ritmo demande à Android de couper les sonneries et les notifications. Les alarmes, les contenus multimédias et les exceptions du système peuvent rester audibles.</string>
+    <string name="focus_silent_grant">Autoriser l’accès à Ne pas déranger</string>
+    <string name="focus_silent_error">Vérifiez le mode Ritmo et l’accès à Ne pas déranger dans les paramètres Android.</string>
+</resources>

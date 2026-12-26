@@ -1,0 +1,14 @@
+<resources>
+    <string name="picker_new_group">Nuevo grupo</string>
+    <string name="picker_edit_group">Editar grupo</string>
+    <string name="picker_clear_search">Borrar búsqueda</string>
+    <string name="group_apps">Apps</string>
+    <string name="group_limits">Límites</string>
+    <string name="group_enabled">Límites del grupo</string>
+    <string name="group_focus_hint">Configura los límites compartidos en la pestaña Límites. Déjalos en blanco para usar el grupo solo en Focus.</string>
+    <string name="group_shared">El tiempo y las aperturas se suman. Cambiar a otra app del grupo cuenta como una apertura más y mantiene la sesión. La pausa se aplica a todo el grupo.</string>
+    <string name="group_grace_help">Si vuelves al grupo antes de que pase este tiempo, retomas la sesión. Si vuelves a la misma app, no consumes otra apertura.</string>
+    <string name="group_try">Probar los límites del grupo</string>
+    <string name="group_preview_only">Esta simulación tiene en cuenta solo los límites del grupo «%1$s».</string>
+    <string name="group_paused">Límites del grupo desactivados</string>
+</resources>

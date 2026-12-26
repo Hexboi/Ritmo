@@ -1,0 +1,27 @@
+<resources>
+    <string name="rule_groups">Group limits also apply (%1$s).</string>
+    <string name="rule_limits">Usage limits</string>
+    <string name="rule_optional">You can leave fields blank if you don’t need them.</string>
+    <string name="rule_opens">Opens per day</string>
+    <string name="rule_session">Minutes per session</string>
+    <string name="rule_pause">Break after a session (minutes)</string>
+    <string name="rule_grace">Return grace period (seconds)</string>
+    <string name="rule_grace_help">If you return before this time is up, your session resumes and the app’s open count stays the same.</string>
+    <string name="rule_example">e.g. %1$d</string>
+    <string name="rule_none">None</string>
+    <string name="rule_range">Enter a number from 0 to %1$d.</string>
+    <string name="rule_session_required">Set a session length before adding a break.</string>
+    <string name="rule_limit_required">Set at least one limit.</string>
+    <string name="rule_try">Can I open the app now?</string>
+    <string name="rule_unlimited">You can open the app. No limits are active.</string>
+    <string name="rule_midnight">You can open the app. Daily counters reset at midnight.</string>
+    <string name="rule_until">You can open the app. If you keep using it, you’ll reach the limit at %1$s.</string>
+    <string name="rule_preview">Simulation · %1$s</string>
+    <string name="rule_save">Save</string>
+    <string name="rule_week_title">No time available</string>
+    <string name="rule_week_message">This schedule blocks %1$s all week.</string>
+    <string name="rule_edit">Edit schedule</string>
+    <string name="rule_save_anyway">Save anyway</string>
+    <string name="rule_remove">Remove</string>
+    <string name="rule_remove_confirm">Remove individual limits for %1$s?</string>
+</resources>

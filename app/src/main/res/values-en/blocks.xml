@@ -1,0 +1,27 @@
+<resources>
+    <string name="block_group">You’ve reached the time limit for the “%1$s” group.</string>
+    <string name="block_daily">You’ve used all your time for today.</string>
+    <plurals name="block_daily_minutes">
+        <item quantity="one">You’ve reached your daily limit of %1$d minute.</item>
+        <item quantity="other">You’ve reached your daily limit of %1$d minutes.</item>
+    </plurals>
+    <string name="block_opens">You’ve reached today’s limit on app opens.</string>
+    <string name="block_session">Your session has ended.</string>
+    <plurals name="block_session_minutes">
+        <item quantity="one">You’ve used this app for %1$d minute. Time for a break.</item>
+        <item quantity="other">You’ve used this app for %1$d minutes. Time for a break.</item>
+    </plurals>
+    <string name="block_pause">Your break isn’t over yet.</string>
+    <string name="block_schedule">You can’t use this app right now.</string>
+    <string name="block_no_retry">%1$s Check your schedule.</string>
+    <string name="block_retry_today">%1$s You can come back at %2$s.</string>
+    <string name="block_retry_tomorrow">%1$s You can come back tomorrow at %2$s.</string>
+    <string name="block_retry_date">%1$s You can come back on %2$s at %3$s.</string>
+    <string name="overlay_close">Close app</string>
+    <string name="overlay_emergency">Emergency</string>
+    <string name="overlay_today">Available from %1$s</string>
+    <string name="overlay_tomorrow">Tomorrow from %1$s</string>
+    <string name="overlay_date">%1$s from %2$s</string>
+    <string name="overlay_no_retry">Check your schedule.</string>
+    <string name="overlay_note">Emergency access ends on exit. Time counts toward your daily limit.</string>
+</resources>

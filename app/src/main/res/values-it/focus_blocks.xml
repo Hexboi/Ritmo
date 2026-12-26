@@ -1,0 +1,6 @@
+<resources>
+    <string name="focus_until_tomorrow">Focus fino a domani alle %1$s</string>
+    <string name="focus_until_date">Focus fino a %1$s alle %2$s</string>
+    <string name="focus_all_week">Focus attivo tutta la settimana</string>
+    <string name="focus_emergency_note">L’emergenza vale fino all’uscita dall’app. Dopo Focus restano validi gli altri limiti.</string>
+</resources>

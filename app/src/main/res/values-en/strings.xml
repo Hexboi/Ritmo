@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Ritmo</string>
+    <string name="service_name">Ritmo · App limits</string>
+    <string name="service_description">Ritmo detects when you switch apps. When you reach a limit, it covers the app with a notice. You can close the app or keep using it in an emergency. Ritmo doesn’t read your screen. It records daily usage time and opens only for apps with limits. Your rules and history stay on your phone. You can turn the service off at any time.</string>
+    <string name="individual">Individual limits</string>
+    <string name="access_title">Accessibility for Ritmo</string>
+    <string name="access_message">Ritmo uses Accessibility to detect app identifiers when you switch windows, even in the background. At your limit, a notice blocks the app. You can go home or continue in an emergency. If the notice cannot open, Ritmo tries to return you to the home screen. Focus can cover all nonessential launchable apps. Focus alone does not record their usage history.\n\nRitmo does not read text or messages. It stores your rules and the daily usage time and opens of apps with limits on this device only. It does not share this data.\n\nYou can turn Ritmo on or off in Android’s Accessibility services.</string>
+    <string name="access_restricted">If Android restricts access, check where you downloaded the app and read the warning under App info.</string>
+    <string name="access_open">Open settings</string>
+    <string name="action_close">Close</string>
+    <string name="access_home_failed">Couldn’t return to the home screen. %1$s</string>
+    <string name="home_title">Get your time back</string>
+    <string name="home_empty">No active limits</string>
+    <string name="home_active">Controls active</string>
+    <string name="home_waiting">Waiting for service</string>
+    <string name="home_limits_pending">Limits aren’t being enforced yet.</string>
+    <string name="home_inactive">Controls off</string>
+    <string name="background_xiaomi">Swiping Ritmo away in Recents can stop your controls. Use this button to remove just the card.</string>
+    <string name="background_close">Remove from Recents</string>
+    <string name="reconnect_xiaomi">After enabling Accessibility, reopen Ritmo from its icon. If blocks are late or missing, tap the shield and check Battery and Autostart.</string>
+    <string name="preview_limits_inactive">This is a preview. Your limits aren’t being enforced right now.</string>
+    <string name="home_apps">My apps</string>
+    <string name="home_apps_hint">Choose an app and set your limits.</string>
+    <string name="action_add">Add</string>
+    <string name="home_create_short">Create</string>
+    <string name="home_session">%1$d min per session</string>
+    <string name="home_paused">Individual limits paused</string>
+    <string name="home_time_used">%1$s of %2$d min</string>
+    <plurals name="home_opens">
+        <item quantity="one">%1$d open</item>
+        <item quantity="other">%1$d opens</item>
+    </plurals>
+    <string name="home_opens_limit">%1$s out of %2$d</string>
+    <string name="home_today">Today %1$s · %2$s</string>
+    <string name="home_add">Add app</string>
+    <string name="home_groups">My groups</string>
+    <string name="home_groups_hint">Share limits across apps or create a group for Focus.</string>
+    <plurals name="home_group_today">
+        <item quantity="one">%1$d app · %2$s today</item>
+        <item quantity="other">%1$d apps · %2$s today</item>
+    </plurals>
+    <string name="home_time_up">Time’s up for today</string>
+    <string name="home_time_left">%1$s left</string>
+    <string name="home_create_group">Create group</string>
+    <string name="home_footer">Daily counts reset at midnight. Your data stays on your phone.</string>
+    <string name="home_remove_hint">Your other limits won’t change.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="picker_choose">Choose an app</string>
+    <plurals name="selected_count">
+        <item quantity="one">%1$d app selected</item>
+        <item quantity="other">%1$d apps selected</item>
+    </plurals>
+    <string name="picker_group">Group name</string>
+    <string name="picker_example">Social media</string>
+    <string name="daily_minutes">Minutes per day</string>
+    <string name="picker_search">Search apps</string>
+    <string name="picker_loading">Finding installed apps…</string>
+    <string name="empty_search">No apps found. Essential system apps are hidden.</string>
+    <string name="picker_selected">%1$s, selected</string>
+    <string name="picker_unselected">%1$s, not selected</string>
+    <string name="picker_unavailable">App unavailable</string>
+    <string name="picker_remove_group">Remove the group “%1$s”?</string>
+    <string name="picker_name_required">Enter a group name</string>
+    <string name="picker_name_used">This name is already in use</string>
+    <string name="picker_min_apps">Choose at least one app for the group.</string>
+</resources>

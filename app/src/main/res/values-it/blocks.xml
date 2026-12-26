@@ -1,0 +1,29 @@
+<resources>
+    <string name="block_group">Hai esaurito il tempo per il gruppo «%1$s».</string>
+    <string name="block_daily">Hai esaurito il tempo per oggi.</string>
+    <plurals name="block_daily_minutes">
+        <item quantity="one">Hai raggiunto il limite giornaliero di %1$d minuto.</item>
+        <item quantity="many">Hai raggiunto il limite giornaliero di %1$d minuti.</item>
+        <item quantity="other">Hai raggiunto il limite giornaliero di %1$d minuti.</item>
+    </plurals>
+    <string name="block_opens">Hai raggiunto il limite di aperture per oggi.</string>
+    <string name="block_session">La sessione è terminata.</string>
+    <plurals name="block_session_minutes">
+        <item quantity="one">Hai usato l’app per %1$d minuto. È ora di fare una pausa.</item>
+        <item quantity="many">Hai usato l’app per %1$d minuti. È ora di fare una pausa.</item>
+        <item quantity="other">Hai usato l’app per %1$d minuti. È ora di fare una pausa.</item>
+    </plurals>
+    <string name="block_pause">La pausa è ancora in corso.</string>
+    <string name="block_schedule">Ora non puoi usare quest’app.</string>
+    <string name="block_no_retry">%1$s Controlla le fasce orarie.</string>
+    <string name="block_retry_today">%1$s Puoi tornare alle %2$s.</string>
+    <string name="block_retry_tomorrow">%1$s Puoi tornare domani alle %2$s.</string>
+    <string name="block_retry_date">%1$s Puoi tornare %2$s alle %3$s.</string>
+    <string name="overlay_close">Chiudi app</string>
+    <string name="overlay_emergency">Emergenza</string>
+    <string name="overlay_today">Disponibile dalle %1$s</string>
+    <string name="overlay_tomorrow">Domani dalle %1$s</string>
+    <string name="overlay_date">%1$s dalle %2$s</string>
+    <string name="overlay_no_retry">Controlla le fasce orarie.</string>
+    <string name="overlay_note">L’emergenza vale fino all’uscita. Il tempo conta nel limite giornaliero.</string>
+</resources>

@@ -1,0 +1,27 @@
+<resources>
+    <string name="rule_groups">Si applicano anche i limiti di gruppo (%1$s).</string>
+    <string name="rule_limits">Limiti di utilizzo</string>
+    <string name="rule_optional">Lascia vuoti i campi che non ti servono.</string>
+    <string name="rule_opens">Aperture al giorno</string>
+    <string name="rule_session">Minuti per sessione</string>
+    <string name="rule_pause">Pausa a fine sessione (minuti)</string>
+    <string name="rule_grace">Tolleranza al rientro (secondi)</string>
+    <string name="rule_grace_help">Se torni nell’app prima che scada questo tempo, riprendi la sessione senza usare un’altra apertura.</string>
+    <string name="rule_example">Es. %1$d</string>
+    <string name="rule_none">Nessuna</string>
+    <string name="rule_range">Inserisci un numero da 0 a %1$d.</string>
+    <string name="rule_session_required">Per aggiungere una pausa, imposta prima la durata della sessione.</string>
+    <string name="rule_limit_required">Imposta almeno un limite.</string>
+    <string name="rule_try">Posso aprire l’app adesso?</string>
+    <string name="rule_unlimited">Puoi aprire l’app. Non ci sono limiti attivi.</string>
+    <string name="rule_midnight">Puoi aprire l’app. A mezzanotte i contatori giornalieri ripartono da zero.</string>
+    <string name="rule_until">Puoi aprire l’app. Se la usi senza interruzioni, il limite scatta alle %1$s.</string>
+    <string name="rule_preview">Simulazione · %1$s</string>
+    <string name="rule_save">Salva</string>
+    <string name="rule_week_title">Nessuna fascia libera</string>
+    <string name="rule_week_message">Gli orari che hai scelto bloccano %1$s per tutta la settimana.</string>
+    <string name="rule_edit">Modifica orari</string>
+    <string name="rule_save_anyway">Salva comunque</string>
+    <string name="rule_remove">Rimuovi</string>
+    <string name="rule_remove_confirm">Vuoi rimuovere i limiti individuali per %1$s?</string>
+</resources>

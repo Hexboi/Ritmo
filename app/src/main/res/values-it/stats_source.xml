@@ -1,0 +1,7 @@
+<resources>
+    <string name="stats_source_android">Android</string>
+    <string name="stats_source_both">Ritmo e Android</string>
+    <string name="stats_source_missing">Dati non disponibili</string>
+    <string name="stats_source_time">Le strisce mostrano il tempo importato da Android. Lo storico può essere incompleto. La media esclude i giorni senza dati.</string>
+    <string name="stats_source_opens">Le aperture non vengono importate. Totale e media si basano solo sui dati di Ritmo.</string>
+</resources>

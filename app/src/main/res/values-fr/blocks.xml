@@ -1,0 +1,29 @@
+<resources>
+    <string name="block_group">Vous avez épuisé le temps prévu pour le groupe « %1$s ».</string>
+    <string name="block_daily">Vous avez utilisé tout votre temps pour aujourd’hui.</string>
+    <plurals name="block_daily_minutes">
+        <item quantity="one">Vous avez atteint votre limite quotidienne de %1$d minute.</item>
+        <item quantity="many">Vous avez atteint votre limite quotidienne de %1$d minutes.</item>
+        <item quantity="other">Vous avez atteint votre limite quotidienne de %1$d minutes.</item>
+    </plurals>
+    <string name="block_opens">Vous avez atteint la limite d’ouvertures du jour.</string>
+    <string name="block_session">Votre session est terminée.</string>
+    <plurals name="block_session_minutes">
+        <item quantity="one">Vous avez utilisé cette application pendant %1$d minute. Il est temps de faire une pause.</item>
+        <item quantity="many">Vous avez utilisé cette application pendant %1$d minutes. Il est temps de faire une pause.</item>
+        <item quantity="other">Vous avez utilisé cette application pendant %1$d minutes. Il est temps de faire une pause.</item>
+    </plurals>
+    <string name="block_pause">Votre pause n’est pas terminée.</string>
+    <string name="block_schedule">Vous ne pouvez pas utiliser cette application pour le moment.</string>
+    <string name="block_no_retry">%1$s Vérifiez les horaires.</string>
+    <string name="block_retry_today">%1$s Vous pourrez revenir à %2$s.</string>
+    <string name="block_retry_tomorrow">%1$s Vous pourrez revenir demain à %2$s.</string>
+    <string name="block_retry_date">%1$s Vous pourrez revenir le %2$s à %3$s.</string>
+    <string name="overlay_close">Fermer</string>
+    <string name="overlay_emergency">Urgence</string>
+    <string name="overlay_today">Disponible dès %1$s</string>
+    <string name="overlay_tomorrow">Demain dès %1$s</string>
+    <string name="overlay_date">%1$s dès %2$s</string>
+    <string name="overlay_no_retry">Vérifiez les horaires.</string>
+    <string name="overlay_note">L’accès d’urgence prend fin à la sortie. Le temps compte dans la limite du jour.</string>
+</resources>

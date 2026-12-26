@@ -1,0 +1,14 @@
+<resources>
+    <string name="picker_new_group">Nouveau groupe</string>
+    <string name="picker_edit_group">Modifier le groupe</string>
+    <string name="picker_clear_search">Effacer la recherche</string>
+    <string name="group_apps">Applis</string>
+    <string name="group_limits">Limites</string>
+    <string name="group_enabled">Limites du groupe</string>
+    <string name="group_focus_hint">Utilisez l’onglet Limites pour définir des limites communes. Laissez les champs vides pour utiliser ce groupe uniquement dans Focus.</string>
+    <string name="group_shared">La durée et les ouvertures se cumulent. Passer à une autre appli du groupe compte comme une ouverture et prolonge la session. La pause concerne tout le groupe.</string>
+    <string name="group_grace_help">Revenez dans le groupe dans ce délai pour reprendre la session. Le retour à la même appli ne compte pas comme une nouvelle ouverture.</string>
+    <string name="group_try">Tester les limites du groupe</string>
+    <string name="group_preview_only">Cette simulation tient compte uniquement des limites du groupe « %1$s ».</string>
+    <string name="group_paused">Limites du groupe désactivées</string>
+</resources>

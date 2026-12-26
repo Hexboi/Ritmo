@@ -1,0 +1,34 @@
+<resources>
+    <attr name="softAccent" format="color" />
+    <attr name="pageColor" format="color" />
+    <color name="swatch_jade">#086751</color>
+    <style name="PaletteJade">
+        <item name="android:colorAccent">@color/swatch_jade</item>
+        <item name="softAccent">#D9F3E7</item>
+        <item name="pageColor">#F3F6F2</item>
+    </style>
+    <color name="swatch_blue">#1856B6</color>
+    <style name="PaletteBlue">
+        <item name="android:colorAccent">@color/swatch_blue</item>
+        <item name="softAccent">#DFEBFF</item>
+        <item name="pageColor">#F1F5FC</item>
+    </style>
+    <color name="swatch_cherry">#A32945</color>
+    <style name="PaletteCherry">
+        <item name="android:colorAccent">@color/swatch_cherry</item>
+        <item name="softAccent">#FCE2E9</item>
+        <item name="pageColor">#FCF3F4</item>
+    </style>
+    <color name="swatch_honey">#805000</color>
+    <style name="PaletteHoney">
+        <item name="android:colorAccent">@color/swatch_honey</item>
+        <item name="softAccent">#FFEDB7</item>
+        <item name="pageColor">#FBF7EC</item>
+    </style>
+    <color name="swatch_iris">#6541BA</color>
+    <style name="PaletteIris">
+        <item name="android:colorAccent">@color/swatch_iris</item>
+        <item name="softAccent">#EDE5FF</item>
+        <item name="pageColor">#F6F3FC</item>
+    </style>
+</resources>

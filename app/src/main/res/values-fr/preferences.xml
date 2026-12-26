@@ -1,0 +1,24 @@
+<resources>
+    <string name="pref_title">Réglages</string>
+    <string name="pref_auto">Vos choix sont enregistrés automatiquement.</string>
+    <string name="pref_theme">Thème</string>
+    <string name="pref_system">Système</string>
+    <string name="pref_light">Clair</string>
+    <string name="pref_dark">Sombre</string>
+    <string name="pref_color">Couleurs</string>
+    <string name="pref_jade">Vert jade</string>
+    <string name="pref_blue">Bleu océan</string>
+    <string name="pref_red">Rouge cerise</string>
+    <string name="pref_gold">Jaune miel</string>
+    <string name="pref_violet">Violet iris</string>
+    <string name="pref_language">Langue</string>
+    <string name="pref_device_language">Langue de l’appareil</string>
+    <string name="pref_clock">Format de l’heure</string>
+    <string name="pref_short">12 heures</string>
+    <string name="pref_long">24 heures</string>
+    <string name="pref_missing">%1$s · non installée</string>
+    <string name="duration_short">&lt; 1 min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_both">%1$d h %2$d min</string>
+</resources>

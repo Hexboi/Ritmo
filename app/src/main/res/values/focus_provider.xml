@@ -1,0 +1,4 @@
+<resources>
+    <string name="focus_mode_name" translatable="false">Ritmo · Focus</string>
+    <bool name="focus_legacy_provider">false</bool>
+</resources>

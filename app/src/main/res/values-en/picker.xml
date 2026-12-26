@@ -1,0 +1,14 @@
+<resources>
+    <string name="picker_new_group">New group</string>
+    <string name="picker_edit_group">Edit group</string>
+    <string name="picker_clear_search">Clear search</string>
+    <string name="group_apps">Apps</string>
+    <string name="group_limits">Limits</string>
+    <string name="group_enabled">Group limits</string>
+    <string name="group_focus_hint">Set shared limits in the Limits tab. Leave them blank to use this group only in Focus.</string>
+    <string name="group_shared">Time and opens are shared. Switching apps within the group counts as another open and keeps the session going. Breaks apply to the whole group.</string>
+    <string name="group_grace_help">Return to the group within this time to resume the session. Returning to the same app also saves an open.</string>
+    <string name="group_try">Test group limits</string>
+    <string name="group_preview_only">This preview checks only the limits for “%1$s”.</string>
+    <string name="group_paused">Group limits off</string>
+</resources>

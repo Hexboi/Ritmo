@@ -1,0 +1,7 @@
+<resources>
+    <string name="stats_source_android">Android</string>
+    <string name="stats_source_both">Ritmo and Android</string>
+    <string name="stats_source_missing">No data available</string>
+    <string name="stats_source_time">Stripes show time imported from Android. Your history may be incomplete. The average excludes days with no data.</string>
+    <string name="stats_source_opens">Imports don’t include app opens. Totals and averages use only Ritmo data.</string>
+</resources>

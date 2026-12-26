@@ -1,0 +1,9 @@
+<resources>
+    <string name="about_title">About and licenses</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_summary">You can use and modify Ritmo for noncommercial purposes.\n\nIf you share a copy of all or part of Ritmo, include the license or its URL and all lines that begin with “Required Notice:” in the Ritmo notices.</string>
+    <string name="about_originals">Original documents in English</string>
+    <string name="about_notice">Ritmo notices</string>
+    <string name="about_third_party">Third-party notices</string>
+    <string name="about_unavailable">This document could not be opened.</string>
+</resources>

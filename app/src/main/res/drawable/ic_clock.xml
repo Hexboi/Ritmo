@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp" android:height="80dp"
+    android:viewportWidth="80" android:viewportHeight="80">
+    <group android:translateX="-14" android:translateY="-14">
+    <!-- A dial, a setting sun and the same rolling horizon as the home screen. -->
+    <path android:strokeColor="#F4FFF6" android:strokeWidth="7.5" android:strokeLineCap="round"
+        android:pathData="M59,29 A25.5,25.5 0,1 0,79,49"/>
+    <path android:fillColor="#FFBD65"
+        android:pathData="M72,29.8 A6.2,6.2 0,1 1,72,42.2 A6.2,6.2 0,1 1,72,29.8 Z"/>
+    <path android:strokeColor="#9CF0CA" android:strokeWidth="6.8" android:strokeLineCap="round"
+        android:pathData="M53.8,43 L53.8,54.2 C58.2,58.4 63,60.9 68.2,58.2"/>
+    <path android:strokeColor="#F4FFF6" android:strokeWidth="6.8" android:strokeLineCap="round"
+        android:pathData="M40,54.7 C45.5,50.9 49.6,50.6 53.8,54.2 C58.2,58.4 63,60.9 68.2,58.2"/>
+    </group>
+</vector>
